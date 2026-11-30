@@ -328,5 +328,15 @@
   "frage": "Wer sitzt im Gespräch, und was weiß ich öffentlich über das Unternehmen?",
   "antwort": "Jan Meyer im Hagen: Vorsitzender der GF, 2nd und 3rd Line, früher GF der SIZ, Verbandsprüfer und Revisionsleiter. Andreas Ewig: Gründungs-GF, 1st Line und intern Personal, Org/IT, Prozesse, früher DSGV. Robert Braun: Leiter Organisation, IT, Projekte & Prozesse, vermutlich mein Vorgesetzter. Eva Sander: Leiterin Personal. Fakten: gegründet 10/2023, Regelbetrieb 07/2024, 96 % der Sparkassen als Kunden, 37 Mitarbeitende, 6 von 7 Verbunddienstleistern gesteuert, dwpbank folgt 2027, nächster Meilenstein Methodenverantwortung für das Drittparteienrisikomanagement der gesamten Gruppe; durchgängige Du-Kultur.",
   "erkenntnis": "Die Team-Seite des Arbeitgebers vor jeder Runde lesen: Werdegänge der Gesprächspartner zeigen, worauf sie achten (Ex-Prüfer → Nachvollziehbarkeit). Öffentliche Fakten darf man zeigen und als Brücke für eigene Ideen nutzen, das ersetzt Insiderwissen. Neue Teilnehmende im Gespräch oft der künftige Vorgesetzte."
+ },
+ {
+  "id": "ich-profil",
+  "datum": "2026-11-30",
+  "arbeitgeber": "Allgemein",
+  "von": "Eigene Vorbereitung",
+  "phase": "Selbstbild",
+  "frage": "Wer bin ich, und was treibt mich an, in wenigen Sätzen?",
+  "antwort": "Kernsatz: Ich bin der Übersetzer zwischen Technik und Fachbereich, der aus Chaos funktionierende Lösungen baut und sie auch betreibt. Roter Faden: Schülervertretung (Vermitteln, Organisieren) → Wirtschaftsinformatik TU Berlin (Schnittstelle IT, Prozesse, BWL) → form4 (Entwickler, ISO 27001, Wissen teilen) → KOSTBAR (Low-Code vom Workshop bis zum Betrieb, IT-Betreuung). Motive: Ordnung in Informationschaos bringen, Wirkung sehen, Wissen teilen, Verantwortung für Sicherheit und Qualität, Technik auch privat ausprobieren.",
+  "erkenntnis": "Eine Person bleibt in Erinnerung über eine klare Rolle (Übersetzer, Techie) plus wenige echte Belege und ein, zwei persönliche Details (Basketball, Deutsch und Arabisch, private Automatisierung). Motive immer mit einer konkreten Station belegen."
  }
 ]
