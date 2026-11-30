@@ -298,5 +298,15 @@
   "frage": "Welche privaten Digitalisierungsprojekte kann ich erzählen?",
   "antwort": "Eigene Website (GitHub Pages) mit einem System für meine Unterlagen: versionierte Lebensläufe, verschlüsselte Dokumente (AES-256), eine kleine Wissensdatenbank mit Erkenntnissen aus Gesprächen; gebaut mit einem KI-Agenten als Entwicklungspartner. Dazu Workflows mit n8n und KI, die Informationen sammeln und auswerten.",
   "erkenntnis": "Passt perfekt zu Themen wie Versionierung, Sicherheit, Wissensmanagement und KI. Offen sagen, dass ein KI-Agent mitentwickelt hat, das ist eine Stärke. Nicht erwähnen, dass dahinter ein Tracker mit vielen Bewerbungen steckt."
+ },
+ {
+  "id": "sam-interview-ergebnis",
+  "datum": "2026-11-30",
+  "arbeitgeber": "S-Auslagerungsmanagement GmbH",
+  "von": "Eileen Kieback & Anne Axthelm (SPB)",
+  "phase": "Nach dem Interview",
+  "frage": "Wie ging es nach dem Video-Interview mit den Geschäftsführern weiter?",
+  "antwort": "Interview am 27.11. lief gut. Am 30.11. kam die Einladung zum persönlichen Kennenlernen am 01.12. in Potsdam, zusätzlich mit Robert Braun. Ziel laut Einladung: Werdegang vertiefen, Einblick in die S-AM und die Position, Zeit für eigene Fragen.",
+  "erkenntnis": "Gute Vorbereitung (Ablauf, Fachfragen, eigene Idee) zahlt sich aus: Nach einem Werktag kam die nächste Runde. Termine schnell bestätigen, per „Allen antworten“, und neue Gesprächspartner vorher recherchieren. In der zweiten Runde geht es mehr um Passung ins Team und Konkretes zur Position."
  }
 ]
