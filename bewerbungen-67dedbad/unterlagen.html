@@ -201,7 +201,7 @@
   }
   function renderBib() {
     const box = $("bib"); box.replaceChildren();
-    const groups = [["cv", "Lebensläufe"], ["letter", "Anschreiben"], ["attachment", "Anlagen"], ["package", "Gesendete Pakete"]];
+    const groups = [["cv", "Lebensläufe"], ["letter", "Anschreiben"], ["attachment", "Anlagen"], ["package", "Gesendete Pakete"], ["contract", "Verträge"], ["info", "Vorbereitung &amp; Notizen"]];
     for (const [k, label] of groups) {
       const ids = Object.keys(man.files).filter(id => man.files[id].kind === k);
       if (!ids.length) continue;
